@@ -27,7 +27,7 @@ public class Pedido {
 
     private String endereco;
 
-    private String codigoRatreio;
+    private TipoPedido tipoPedido;
 
     private StatusPedido statusPedido;
 
@@ -39,7 +39,6 @@ public class Pedido {
     public List<ItensPedido> itensPedidos;
 
     public String motivoCancelamento;
-
 
     private void permiteEdicao() {
         if (this.statusPedido != PENDENTE) {

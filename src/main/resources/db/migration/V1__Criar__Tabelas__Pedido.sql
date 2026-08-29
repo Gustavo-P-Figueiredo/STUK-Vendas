@@ -2,7 +2,7 @@ CREATE TABLE pedido (
    pedido_id BIGINT NOT NULL,
    cliente_id BIGINT,
    endereco VARCHAR(255),
-   codigo_ratreio VARCHAR(255),
+   tipoPedido VARCHAR(50),
    status_pedido VARCHAR(50),
    valor_total NUMERIC(19, 2),
    quant_itens INT NOT NULL,
