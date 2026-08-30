@@ -35,7 +35,7 @@ public class Pedido {
 
     private int quantItens;
 
-    @OneToMany(mappedBy = "itensPedidoId", cascade = CascadeType.ALL)
+    @OneToMany(mappedBy = "pedido", cascade = CascadeType.ALL)
     public List<ItensPedido> itensPedidos;
 
     public String motivoCancelamento;
@@ -47,4 +47,5 @@ public class Pedido {
             );
         }
     }
+
 }

@@ -10,7 +10,7 @@ import jakarta.validation.constraints.Positive;
 import java.math.BigDecimal;
 import java.util.List;
 
-public record PedidoDTO(Long id,
+public record PedidoDTO(Long pedidoId,
                         @NotNull
                         Long clienteId,
 
